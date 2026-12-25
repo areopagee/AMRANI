@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AMRANI Cars</title>
+<meta name="description" content="AMRANI Cars: car rental in Aïn Chock, Casablanca. Choose a car by category and book on WhatsApp.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1233);--ink:light-dark(#12163a,#f1f3ff);--soft:light-dark(#4b5078,#b9c0ea);--line:light-dark(#d5d9f2,#333b75);--tile:light-dark(#e6eaff,#1c2560);--card:light-dark(#fff,#141a47);--blue:#2438d1;--link:light-dark(#2438d1,#a9b6ff);--red:#d92b26}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Alexandria,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,76px) max(5vw,16px,calc((100vw - 1240px)/2))}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:800;line-height:1.1;text-wrap:balance}h2{font-size:clamp(30px,4vw,44px)}
+a{color:var(--link)}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+input,select,textarea{width:100%;min-height:46px;padding:9px 12px;background:var(--bg);border:1px solid var(--line);border-radius:8px}
+label{display:grid;gap:5px;font-size:14px;font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 20px;border:0;border-radius:8px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;cursor:pointer}
+.btn:hover{background:#b91f1b}.btn.alt{background:var(--tile);color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--blue);color:#fff;overflow:hidden}
+.hero :focus-visible{outline-color:#fff}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;padding:14px max(5vw,16px,calc((100vw - 1240px)/2))}
+.logo{font-size:22px;font-weight:800;color:#fff;text-decoration:none;margin-inline-end:auto}.logo span{font-weight:400}
+.top nav{display:flex;gap:22px}.top nav a{color:#fff;text-decoration:none;padding:10px 0}.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.langs{display:flex}.langs button{min-width:44px;min-height:44px;background:none;border:0;border-radius:8px;color:#fff;cursor:pointer}.langs [aria-pressed=true]{background:#fff;color:#2438d1;font-weight:700}
+.say{padding:clamp(22px,4vw,52px) max(5vw,16px,calc((100vw - 1240px)/2)) 0;display:grid;gap:18px;justify-items:start}
+.say h1{font-size:clamp(34px,5.4vw,52px);max-width:17ch}.say p{max-width:52ch;font-size:17px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}.acts .btn.alt{background:#fff;color:#2438d1}
+.scene{display:block;width:100%;height:clamp(250px,33vw,430px);margin-top:12px}
+@media(max-width:600px){.top nav{order:3;width:100%}}
+</style>
+<header class="hero" id="home">
+  <div class="top">
+    <a class="logo" href="#home" dir="ltr">AMRANI <span>cars</span></a>
+    <nav><a href="#market" data-t="nav1">Market</a><a href="#how" data-t="nav2">How to rent</a><a href="#contact" data-t="nav3">Contact</a></nav>
+    <div class="langs" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="fr" aria-pressed="false" aria-label="Français">FR</button><button data-l="ar" aria-pressed="false" aria-label="العربية">ع</button></div>
+  </div>
+  <div class="say">
+    <h1 data-t="h1">Rent a car in Casablanca</h1>
+    <p data-t="lead">Choose a car by category, set your dates and send your request on WhatsApp. We reply to confirm the car and the price.</p>
+    <div class="acts"><a class="btn" href="#market" data-t="see">See the cars</a><a class="btn alt" href="tel:+212644635207"><bdi dir="ltr">+212 644 635 207</bdi></a></div>
+  </div>
+  <svg class="scene" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A red car on a road in front of white city buildings">
+    <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2438d1"/><stop offset="1" stop-color="#7f9bff"/></linearGradient><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfdcff"/><stop offset="1" stop-color="#5570d8"/></linearGradient>
+    <clipPath id="hb"><path d="M16 92V62Q18 50 38 47L88 42L114 14Q118 10 130 10H252Q264 10 270 22L284 48Q292 54 292 64V92Z"/></clipPath></defs>
+    <rect width="1200" height="400" fill="url(#sk)"/>
+    <circle cx="880" cy="130" r="66" fill="#fff" opacity=".92"/>
+    <g fill="#9db3ff"><path d="M0 190h90v-40h80v60h70v-90h60v110h110v-60h90v80h120v-110h70v90h120v-50h100v70h90v-90h80v60h120v170H0z"/></g>
+    <g fill="#fff"><path d="M40 170h170v170H40zM210 220h140v120H210zM760 200h150v140H760zM910 150h130v190H910zM1040 210h160v130h-160z"/></g>
+    <g fill="#ccd7ff"><path d="M170 170h40v170h-40zM320 220h30v120h-30zM880 200h30v140h-30zM1010 150h30v190h-30z"/></g>
+    <g fill="#fff"><path d="M470 60h64v280h-64zM462 52h80v14h-80zM484 26h36v28h-36z"/><circle cx="502" cy="22" r="10"/></g><path d="M516 66h18v274h-18z" fill="#ccd7ff"/>
+    <g fill="#2438d1"><path id="ar" d="M62 340v-54a18 18 0 0 1 36 0v54z"/><use href="#ar" x="50"/><use href="#ar" x="166"/><use href="#ar" x="210"/><use href="#ar" x="718"/><use href="#ar" x="764"/><use href="#ar" x="872"/><use href="#ar" x="998"/><use href="#ar" x="1052"/><path d="M66 196h24v30H66zM116 196h24v30h-24zM934 178h22v28h-22zM974 178h22v28h-22zM934 226h22v28h-22zM974 226h22v28h-22zM492 100h14v34h-14zM492 160h14v34h-14z"/></g>
+    <g stroke="#17218c" fill="none" stroke-linecap="round"><path d="M392 344Q400 250 384 160" stroke-width="12"/><path d="M384 160q-46-32-72 14M384 160q-26-52-66-36M384 160q8-50 50-46M384 160q42-28 72 12M384 160q28 6 40 46M384 160q-30 8-38 48" stroke-width="11"/></g>
+    <rect y="334" width="1200" height="66" fill="#17218c"/><rect y="334" width="1200" height="8" fill="#eef1ff"/>
+    <path d="M0 374H1200" stroke="#fff" stroke-width="5" stroke-dasharray="60 44"/>
+    <g transform="translate(400 180) scale(1.45)">
+      <ellipse cx="156" cy="119" rx="150" ry="7" fill="#0b1157"/>
+      <path d="M130 6H250" stroke="#0b1157" stroke-width="5" stroke-linecap="round"/>
+      <path d="M16 92V62Q18 50 38 47L88 42L114 14Q118 10 130 10H252Q264 10 270 22L284 48Q292 54 292 64V92Z" fill="#e5342e"/>
+      <g clip-path="url(#hb)"><path d="M0 72H320V100H0z" fill="#a3161a"/><path d="M18 50L88 44H284" stroke="#ff9189" stroke-width="3" fill="none"/></g>
+      <path d="M100 42L120 19Q122 17 130 17H164V42ZM170 17H216V42H170ZM222 17H248Q256 17 260 24L268 42H222Z" fill="url(#gl)"/>
+      <path d="M167 44V88M219 44V74M176 54h12M228 54h12" stroke="#7d0f13" stroke-width="2.5"/>
+      <path d="M17 56h18l-5 11H16z" fill="#fff"/><path d="M284 52h7v16h-9z" fill="#ffb3ae"/>
+      <g fill="#12163a"><circle cx="70" cy="94" r="27"/><circle cx="242" cy="94" r="27"/></g><g fill="#d6ddfb"><circle cx="70" cy="94" r="14"/><circle cx="242" cy="94" r="14"/></g><g fill="#12163a"><circle cx="70" cy="94" r="5"/><circle cx="242" cy="94" r="5"/></g>
+    </g>
+  </svg>
+</header>
+
+<style>
+.mk{display:grid;gap:24px}.mk>p{color:var(--soft);max-width:65ch;margin-top:-10px}
+.find{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:18px;background:var(--tile);border-radius:12px}
+.cats{display:flex;flex-wrap:wrap;gap:8px}
+.cats button{min-height:46px;padding:8px 16px;border:1px solid var(--line);border-radius:8px;background:none;cursor:pointer;font-weight:500}.cats button:hover{border-color:var(--link)}
+.cats [aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.cats small{font-size:14px;opacity:.8;margin-inline-start:4px}
+.group{display:grid;gap:14px;margin-top:10px}.group h3{font-size:24px;font-weight:700}.group>p{color:var(--soft);margin-top:-12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:20px}
+.car{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.car img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--tile)}
+.car svg{aspect-ratio:16/10;display:block;width:100%;background:var(--tile);padding:22px 20px 12px}
+.car div{padding:16px;display:grid;gap:8px;flex:1;align-content:space-between}
+.car h4{margin:0;font-size:18px;line-height:1.3}.car .sp{font-size:14px;color:var(--soft)}
+.pr{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px}.pr b{font-size:26px;font-weight:800}.pr span{font-size:14px;color:var(--soft)}
+.none{padding:30px;background:var(--tile);border-radius:12px}
+.err{color:light-dark(#b91f1b,#ff9c96);font-weight:500}
+@media(max-width:860px){.find{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.find{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<section class="band mk" id="market">
+  <h2 data-t="mk">Car market</h2>
+  <p data-t="sample">Sample cars and prices. We confirm the real car and price when you send a request.</p>
+  <div class="find">
+    <label><span data-t="from">Pick-up date</span><input type="date" id="d1"></label>
+    <label><span data-t="to">Return date</span><input type="date" id="d2"></label>
+    <label><span data-t="gear">Gearbox</span><select id="gear"><option value="" data-t="any">Any</option><option value="m" data-t="man">Manual</option><option value="a" data-t="aut">Automatic</option></select></label>
+    <label><span data-t="sort">Sort by</span><select id="sort"><option value="up" data-t="low">Lowest price</option><option value="down" data-t="high">Highest price</option><option value="seats" data-t="most">Most seats</option></select></label>
+  </div>
+  <div class="cats" id="cats" role="group" aria-label="Categories"></div>
+  <p class="err" id="derr" role="alert" hidden></p>
+  <div id="list"></div>
+</section>
+
+<style>
+.how{background:var(--blue);color:#fff}
+.how ol{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.how li{border-top:3px solid #fff;padding-top:16px}.how h3{font-size:22px;margin-bottom:6px}
+@media(max-width:700px){.how ol{grid-template-columns:minmax(0,1fr);gap:24px}}
+</style>
+<section class="band how" id="how">
+  <h2 data-t="how">Three steps to the keys</h2>
+  <ol>
+    <li><h3 data-t="s1">Choose</h3><p data-t="s1p">Set your dates and open a category. Each car shows its daily price and the total for your dates.</p></li>
+    <li><h3 data-t="s2">Send</h3><p data-t="s2p">Press “Book”, add your name and pick-up place, then send the ready-made message on WhatsApp or by email.</p></li>
+    <li><h3 data-t="s3">Confirm</h3><p data-t="s3p">We answer with availability, the final price and the rental conditions. Nothing is paid on this site.</p></li>
+  </ol>
+</section>
+
+<style>
+.con{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px 60px;align-items:start}
+.con>div{display:grid;gap:18px;justify-items:start}
+dl{margin:0}dl div{padding:16px 0;border-bottom:1px solid var(--line)}dl div:first-child{padding-top:0}dt{font-size:14px;color:var(--soft)}dd{margin:0;font-size:clamp(19px,2.4vw,25px);font-weight:700;overflow-wrap:anywhere}
+footer{background:#17218c;color:#fff;padding-block:28px!important;display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}footer a{color:#fff}
+@media(max-width:700px){.con{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band con" id="contact">
+  <div><h2 data-t="con">Contact and support</h2><p data-t="conp">Need a car that is not listed, or help with a rental? Write or call us.</p><a class="btn" id="wa0" href="https://wa.me/212644635207" target="_blank" rel="noopener" data-t="wa">Open WhatsApp</a></div>
+  <dl>
+    <div><dt data-t="ph">Phone and WhatsApp</dt><dd><a href="tel:+212644635207"><bdi dir="ltr">+212 644 635 207</bdi></a></dd></div>
+    <div><dt data-t="em">Email</dt><dd><a href="mailto:Car@amranit.space"><bdi dir="ltr">Car@amranit.space</bdi></a></dd></div>
+    <div><dt data-t="ad">Address</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=A%C3%AFn+Chock+Casablanca+Morocco" target="_blank" rel="noopener" data-t="addr">Aïn Chock, Casablanca, Morocco</a></dd></div>
+  </dl>
+</section>
+</main>
+<footer class="band"><b dir="ltr">AMRANI cars</b><span data-t="foot">Car rental in Aïn Chock</span><a href="#home" data-t="up">Back to top</a></footer>
+
+<style>
+dialog{width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;padding:0;border:0;border-radius:14px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#0b1157cc}
+#pic img{display:block;width:100%;height:220px;object-fit:cover}
+#pic svg{display:block;width:100%;height:150px;background:var(--tile);padding:20px 0 8px}
+dialog form{padding:20px;display:grid;gap:14px}dialog h2{font-size:26px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#sum{font-size:20px;font-weight:700}.acts2{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:400px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<dialog id="dlg" aria-labelledby="bn">
+  <div id="pic"></div>
+  <form id="bf">
+    <h2 id="bn"></h2>
+    <div class="two"><label><span data-t="from">Pick-up date</span><input type="date" id="b1"></label><label><span data-t="to">Return date</span><input type="date" id="b2"></label></div>
+    <div class="two"><label><span data-t="nm">Your name</span><input id="who" autocomplete="name"></label><label><span data-t="pl">Pick-up place</span><input id="place"></label></div>
+    <label><span data-t="nt">Message (optional)</span><textarea id="note" rows="2"></textarea></label>
+    <p id="sum" aria-live="polite"></p>
+    <div class="acts2" id="send"><a class="btn" id="wa" target="_blank" rel="noopener" data-t="swa">Send on WhatsApp</a><a class="btn alt" id="ml" data-t="sml">Send by email</a><button type="button" class="btn alt" id="cp" data-t="cp">Copy message</button></div>
+    <button type="button" class="btn alt" id="cl" data-t="cl">Close</button>
+  </form>
+</dialog>
+
+<script>
+{
+/* ===== EDIT YOUR CARS HERE =====
+   cat: eco | sedan | suv | lux | van   gear: m (manual) | a (automatic)   fuel: d (diesel) | p (petrol) | h (hybrid)
+   price: dirhams per day   color: colour of the drawing
+   img: photo file name, in the SAME FOLDER as index.html. If the file is missing, the drawing shows instead. */
+const CARS=[
+ {n:'Dacia Sandero',img:'dacia-sandero.jpg',cat:'eco',seats:5,gear:'m',fuel:'d',price:250,color:'#e5342e'},
+ {n:'Renault Clio',img:'renault-clio.jpg',cat:'eco',seats:5,gear:'m',fuel:'d',price:300,color:'#f0f2fa'},
+ {n:'Peugeot 208',img:'peugeot-208.jpg',cat:'eco',seats:5,gear:'a',fuel:'p',price:350,color:'#3f6df0'},
+ {n:'Hyundai i10',img:'hyundai-i10.jpg',cat:'eco',seats:5,gear:'m',fuel:'p',price:240,color:'#9aa3b8'},
+ {n:'Dacia Logan',img:'dacia-logan.jpg',cat:'sedan',seats:5,gear:'m',fuel:'d',price:270,color:'#f0f2fa'},
+ {n:'Hyundai Accent',img:'hyundai-accent.jpg',cat:'sedan',seats:5,gear:'a',fuel:'d',price:380,color:'#68708a'},
+ {n:'Skoda Octavia',img:'skoda-octavia.jpg',cat:'sedan',seats:5,gear:'a',fuel:'d',price:550,color:'#2b49b8'},
+ {n:'Dacia Duster',img:'dacia-duster.jpg',cat:'suv',seats:5,gear:'m',fuel:'d',price:400,color:'#b9653a'},
+ {n:'Hyundai Tucson',img:'hyundai-tucson.jpg',cat:'suv',seats:5,gear:'a',fuel:'d',price:700,color:'#68708a'},
+ {n:'Volkswagen T-Roc',img:'volkswagen-t-roc.jpg',cat:'suv',seats:5,gear:'a',fuel:'d',price:650,color:'#f0f2fa'},
+ {n:'Toyota RAV4',img:'toyota-rav4.jpg',cat:'suv',seats:5,gear:'a',fuel:'h',price:850,color:'#e5342e'},
+ {n:'Mercedes-Benz C-Class',img:'mercedes-benz-c-class.jpg',cat:'lux',seats:5,gear:'a',fuel:'d',price:1200,color:'#9aa3b8'},
+ {n:'BMW 5 Series',img:'bmw-5-series.jpg',cat:'lux',seats:5,gear:'a',fuel:'d',price:1600,color:'#2b49b8'},
+ {n:'Audi A6',img:'audi-a6.jpg',cat:'lux',seats:5,gear:'a',fuel:'d',price:1500,color:'#3b4055'},
+ {n:'Dacia Lodgy',img:'dacia-lodgy.jpg',cat:'van',seats:7,gear:'m',fuel:'d',price:450,color:'#9aa3b8'},
+ {n:'Hyundai Staria',img:'hyundai-staria.jpg',cat:'van',seats:9,gear:'a',fuel:'d',price:1100,color:'#f0f2fa'},
+ {n:'Mercedes-Benz Vito',img:'mercedes-benz-vito.jpg',cat:'van',seats:9,gear:'m',fuel:'d',price:1200,color:'#3b4055'}
+];
+const CATS=['eco','sedan','suv','lux','van'];
+const TX={
+en:{all:'All',eco:'Economy',sedan:'Sedans',suv:'SUV and 4x4',lux:'Premium',van:'Family and vans',ecop:'Small cars for the city, easy to park.',sedanp:'More boot space for longer drives.',suvp:'Higher seats for families and mountain roads.',luxp:'For business, weddings and special days.',vanp:'Seven to nine seats for groups.',seats:'seats',m:'Manual',a:'Automatic',d:'Diesel',p:'Petrol',h:'Hybrid',day:'MAD per day',tot:(t,d)=>`${t} MAD for ${d} ${d>1?'days':'day'}`,book:'Book',bad:'The return date must be after the pick-up date.',none:'No car in this category with that gearbox. Choose “Any” to see more.',copied:'Copied',nocopy:'Copy failed',hi:'Hello AMRANI Cars, I would like to rent:',wn:'Name',wp:'Pick-up place',wt:'Estimated total'},
+fr:{nav1:'Nos voitures',nav2:'Comment louer',nav3:'Contact',h1:'Location de voitures à Casablanca',lead:'Choisissez une voiture par catégorie, indiquez vos dates et envoyez votre demande sur WhatsApp. Nous confirmons la voiture et le prix.',see:'Voir les voitures',mk:'Nos voitures',sample:'Voitures et prix donnés à titre d’exemple. Nous confirmons la voiture et le prix réels après votre demande.',from:'Date de départ',to:'Date de retour',gear:'Boîte de vitesses',any:'Toutes',man:'Manuelle',aut:'Automatique',sort:'Trier par',low:'Prix croissant',high:'Prix décroissant',most:'Nombre de places',how:'Trois étapes jusqu’aux clés',s1:'Choisir',s1p:'Indiquez vos dates et ouvrez une catégorie. Chaque voiture affiche son prix par jour et le total pour vos dates.',s2:'Envoyer',s2p:'Appuyez sur « Réserver », ajoutez votre nom et le lieu de prise en charge, puis envoyez le message déjà prêt par WhatsApp ou par e-mail.',s3:'Confirmer',s3p:'Nous répondons avec la disponibilité, le prix final et les conditions de location. Aucun paiement sur ce site.',con:'Contact et assistance',conp:'Vous cherchez une autre voiture ou avez besoin d’aide pendant une location ? Écrivez-nous ou appelez-nous.',wa:'Ouvrir WhatsApp',ph:'Téléphone et WhatsApp',em:'E-mail',ad:'Adresse',addr:'Aïn Chock, Casablanca, Maroc',foot:'Location de voitures à Aïn Chock',up:'Haut de page',nm:'Votre nom',pl:'Lieu de prise en charge',nt:'Message (facultatif)',swa:'Envoyer sur WhatsApp',sml:'Envoyer par e-mail',cp:'Copier le message',cl:'Fermer',
+all:'Toutes',eco:'Économique',sedan:'Berlines',suv:'SUV et 4x4',lux:'Premium',van:'Familiales et vans',ecop:'Petites voitures pour la ville, faciles à garer.',sedanp:'Un plus grand coffre pour les longs trajets.',suvp:'Position haute pour la famille et la montagne.',luxp:'Pour les affaires, les mariages et les grands jours.',vanp:'De sept à neuf places pour les groupes.',seats:'places',m:'Manuelle',a:'Automatique',d:'Diesel',p:'Essence',h:'Hybride',day:'MAD par jour',tot:(t,d)=>`${t} MAD pour ${d} jour${d>1?'s':''}`,book:'Réserver',bad:'La date de retour doit être après la date de départ.',none:'Aucune voiture avec cette boîte dans cette catégorie. Choisissez « Toutes » pour en voir plus.',copied:'Copié',nocopy:'Échec de la copie',hi:'Bonjour AMRANI Cars, je souhaite louer :',wn:'Nom',wp:'Lieu de prise en charge',wt:'Total estimé'},
+ar:{nav1:'السيارات',nav2:'كيفية الكراء',nav3:'اتصل بنا',h1:'كراء السيارات في الدار البيضاء',lead:'اختر سيارة حسب الفئة، حدد التواريخ وأرسل طلبك عبر واتساب. نجيبك لتأكيد السيارة والثمن.',see:'شاهد السيارات',mk:'سوق السيارات',sample:'السيارات والأثمنة المعروضة أمثلة فقط. نؤكد لك السيارة والثمن الحقيقي بعد إرسال الطلب.',from:'تاريخ الاستلام',to:'تاريخ الإرجاع',gear:'علبة السرعة',any:'الكل',man:'يدوية',aut:'أوتوماتيكية',sort:'ترتيب حسب',low:'الأقل ثمنا',high:'الأعلى ثمنا',most:'عدد المقاعد',how:'ثلاث خطوات لاستلام المفاتيح',s1:'اختر',s1p:'حدد التواريخ وافتح إحدى الفئات. تظهر كل سيارة ثمنها اليومي والمجموع حسب تواريخك.',s2:'أرسل',s2p:'اضغط على «احجز»، أضف اسمك ومكان الاستلام، ثم أرسل الرسالة الجاهزة عبر واتساب أو البريد الإلكتروني.',s3:'أكد',s3p:'نجيبك بالتوفر والثمن النهائي وشروط الكراء. لا يتم أي دفع على هذا الموقع.',con:'الاتصال والدعم',conp:'تبحث عن سيارة غير معروضة أو تحتاج مساعدة أثناء الكراء؟ راسلنا أو اتصل بنا.',wa:'افتح واتساب',ph:'الهاتف وواتساب',em:'البريد الإلكتروني',ad:'العنوان',addr:'عين الشق، الدار البيضاء، المغرب',foot:'كراء السيارات في عين الشق',up:'إلى الأعلى',nm:'اسمك',pl:'مكان الاستلام',nt:'رسالة (اختياري)',swa:'أرسل عبر واتساب',sml:'أرسل بالبريد',cp:'انسخ الرسالة',cl:'إغلاق',
+all:'الكل',eco:'اقتصادية',sedan:'سيدان',suv:'دفع رباعي',lux:'فاخرة',van:'عائلية وفان',ecop:'سيارات صغيرة للمدينة وسهلة الركن.',sedanp:'صندوق أوسع للرحلات الطويلة.',suvp:'جلوس مرتفع للعائلة وطرق الجبل.',luxp:'للأعمال والأعراس والمناسبات.',vanp:'من سبعة إلى تسعة مقاعد للمجموعات.',seats:'مقاعد',m:'يدوية',a:'أوتوماتيكية',d:'ديزل',p:'بنزين',h:'هجينة',day:'درهم لليوم',tot:(t,d)=>`${t} درهم، عدد الأيام: ${d}`,book:'احجز',bad:'يجب أن يكون تاريخ الإرجاع بعد تاريخ الاستلام.',none:'لا توجد سيارة بهذه العلبة في هذه الفئة. اختر «الكل» لرؤية المزيد.',copied:'تم النسخ',nocopy:'تعذر النسخ',hi:'السلام عليكم AMRANI Cars، أريد كراء:',wn:'الاسم',wp:'مكان الاستلام',wt:'المجموع التقديري'}};
+const $=i=>document.getElementById(i),texts=[...document.querySelectorAll('[data-t]')];
+texts.forEach(e=>TX.en[e.dataset.t]??=e.textContent);
+
+const SH={
+ eco:['M22 98V74Q24 64 40 60L84 54L112 28Q118 22 130 22H220Q236 22 246 36L262 58Q278 62 278 78V98Z','M98 54L120 31Q123 28 130 28H164V54ZM170 28H216Q228 28 236 40L246 54H170Z',68,236,22,'M24 64h16l-5 10H22z','M268 62h9v13h-7z'],
+ sedan:['M14 98V76Q16 64 36 60L92 54L124 30Q130 25 142 25H198Q210 25 222 34L250 54L290 58Q304 62 304 76V98Z','M106 54L130 34Q133 31 140 31H164V54ZM170 31H196Q206 31 214 38L234 54H170Z',66,248,22,'M17 65h18l-6 10H14z','M291 61h12v11h-9z'],
+ suv:['M16 92V62Q18 50 38 47L88 42L114 14Q118 10 130 10H252Q264 10 270 22L284 48Q292 54 292 64V92Z','M100 42L120 19Q122 17 130 17H164V42ZM170 17H216V42H170ZM222 17H248Q256 17 260 24L268 42H222Z',70,242,25,'M17 56h18l-5 11H16z','M284 52h7v16h-9z'],
+ lux:['M8 98V80Q12 66 34 62L104 54L140 32Q148 27 162 27H200Q222 27 246 44L266 56L300 60Q312 64 312 78V98Z','M118 54L146 36Q150 33 160 33H184V54ZM190 33H200Q218 33 236 46L246 54H190Z',62,254,23,'M13 69h22l-8 8H9z','M298 64h13v8h-16z'],
+ van:['M14 94V64Q16 52 32 46L52 40L92 8Q98 4 110 4H288Q302 4 304 18V94Z','M68 40L98 13Q101 11 108 11H134V42H68ZM141 11H206V42H141ZM213 11H290Q296 11 296 18V42H213Z',68,250,23,'M16 57h18l-5 11H14z','M297 48h7v20h-7z']};
+let uid=0;
+const draw=c=>{const [b,g,x1,x2,r,l,t]=SH[c.cat],id='c'+uid++,y=120-r-1;return `<svg viewBox="0 0 320 128" aria-hidden="true"><clipPath id="${id}"><path d="${b}"/></clipPath><ellipse cx="160" cy="120" rx="150" ry="6" fill="#12163a" opacity=".25"/><path d="${b}" fill="${c.color}"/><g clip-path="url(#${id})"><path d="M0 76H320V100H0z" opacity=".25"/><path d="M0 ${c.cat=='van'||c.cat=='suv'?47:59}H320" stroke="#fff" stroke-width="2.5" opacity=".55"/></g><path d="${g}" fill="#26305f"/><path d="M167 56V88M176 64h12" stroke="#12163a" stroke-width="2" opacity=".5"/><path d="${l}" fill="#fff" stroke="#12163a" stroke-opacity=".35"/><path d="${t}" fill="#c81f1b"/>${[x1,x2].map(x=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#12163a"/><circle cx="${x}" cy="${y}" r="${r*.55}" fill="#d6ddfb"/><circle cx="${x}" cy="${y}" r="4" fill="#12163a"/>`).join('')}</svg>`};
+
+const pic=c=>`<img src="${c.img}" alt="${c.n}" data-i="${CARS.indexOf(c)}">`;
+document.addEventListener('error',e=>{const i=e.target.dataset?.i;if(i)e.target.outerHTML=draw(CARS[i])},true);
+
+let lang='en',cat='all',sel=null;
+try{const s=localStorage.getItem('amrani-lang');if(TX[s])lang=s}catch{}
+const L=k=>TX[lang][k]??TX.en[k];
+const iso=n=>{const d=new Date();d.setDate(d.getDate()+n);return [d.getFullYear(),d.getMonth()+1,d.getDate()].map(v=>String(v).padStart(2,'0')).join('-')};
+const days=()=>{const n=(Date.parse($('d2').value)-Date.parse($('d1').value))/864e5;return n>0?Math.round(n):0};
+const num=n=>n.toLocaleString('fr-FR').replace(/\s/g,' ');
+for(const i of['d1','b1']){$(i).value=iso(1);$(i).min=iso(0)}
+for(const i of['d2','b2']){$(i).value=iso(4);$(i).min=iso(1)}
+
+function list(){
+ const g=$('gear').value,s=$('sort').value,d=days();
+ const ok=CARS.filter(c=>!g||c.gear==g).sort((a,b)=>s=='up'?a.price-b.price:s=='down'?b.price-a.price:b.seats-a.seats||a.price-b.price);
+ $('cats').innerHTML=['all',...CATS].map(k=>`<button data-c="${k}" aria-pressed="${k==cat}">${L(k)} <small>${k=='all'?ok.length:ok.filter(c=>c.cat==k).length}</small></button>`).join('');
+ $('derr').hidden=!!d;$('derr').textContent=d?'':L('bad');
+ $('list').innerHTML=CATS.filter(k=>cat=='all'||k==cat).map(k=>{const r=ok.filter(c=>c.cat==k);return !r.length&&cat=='all'?'':`<section class="group" style="margin-bottom:36px"><h3>${L(k)}</h3><p>${L(k+'p')}</p>${r.length?`<div class="grid">${r.map(c=>`<article class="car">${pic(c)}<div><h4><bdi>${c.n}</bdi></h4><p class="sp">${c.seats} ${L('seats')} · ${L(c.gear)} · ${L(c.fuel)}</p><p class="pr"><b>${num(c.price)}</b><span>${L('day')}</span></p><p class="sp">${d?L('tot')(num(c.price*d),d):''}</p><button class="btn" data-b="${CARS.indexOf(c)}" aria-label="${L('book')} ${c.n}">${L('book')}</button></div></article>`).join('')}</div>`:`<p class="none">${L('none')}</p>`}</section>`}).join('');
+}
+function msg(){
+ const d=days(),v=i=>$(i).value.trim();
+ return [L('hi'),sel.n,`${L('from')}: ${v('d1')}`,`${L('to')}: ${v('d2')}`,v('who')&&`${L('wn')}: ${v('who')}`,v('place')&&`${L('wp')}: ${v('place')}`,`${L('wt')}: ${L('tot')(num(sel.price*d),d)}`,v('note')].filter(Boolean).join('\n');
+}
+function sum(){
+ if(!sel)return;const d=days();
+ $('bn').textContent=sel.n;$('send').hidden=!d;$('send').style.display=d?'':'none';
+ $('sum').className=d?'':'err';$('sum').textContent=d?L('tot')(num(sel.price*d),d):L('bad');
+ if(d){const m=encodeURIComponent(msg());$('wa').href='https://wa.me/212644635207?text='+m;$('ml').href='mailto:Car@amranit.space?subject='+encodeURIComponent('AMRANI Cars: '+sel.n)+'&body='+m}
+}
+function setLang(l){
+ lang=l;document.documentElement.lang=l;document.documentElement.dir=l=='ar'?'rtl':'ltr';
+ texts.forEach(e=>e.textContent=L(e.dataset.t));
+ document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==l));
+ try{localStorage.setItem('amrani-lang',l)}catch{}
+ list();sum();
+}
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+$('cats').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;list();$('cats').querySelector(`[data-c=${cat}]`).focus()}};
+$('list').onclick=e=>{const b=e.target.closest('[data-b]');if(b){sel=CARS[b.dataset.b];$('pic').innerHTML=pic(sel);sum();$('dlg').showModal()}};
+for(const [a,b] of[['d1','b1'],['d2','b2'],['b1','d1'],['b2','d2']])$(a).addEventListener('input',()=>{$(b).value=$(a).value;list();sum()});
+$('gear').onchange=$('sort').onchange=list;
+for(const i of['who','place','note'])$(i).addEventListener('input',sum);
+$('bf').onsubmit=e=>e.preventDefault();
+$('cl').onclick=()=>$('dlg').close();
+$('dlg').onclick=e=>{if(e.target==$('dlg'))$('dlg').close()};
+$('cp').onclick=async()=>{let k='copied';try{await navigator.clipboard.writeText(msg())}catch{k='nocopy'}$('cp').textContent=L(k);setTimeout(()=>$('cp').textContent=L('cp'),1800)};
+setLang(lang);
+}
+</script>
+</body>
+</html>
